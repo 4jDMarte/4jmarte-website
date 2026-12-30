@@ -28,6 +28,20 @@
                             900: '#0c4a6e',
                             950: '#082f49',
                         }
+                       .jm-draft-btn--compact {
+                            padding: 12px 18px;
+                            min-height: 46px;
+                            border-radius: 10px;
+                             gap: 8px;
+                              text-transform: uppercase;
+                              letter-spacing: 0.06em;
+                              font-size: 12px;
+                              font-weight: 700;
+                        }
+                            .jm-draft-btn--compact .jm-draft-text small,
+                            .jm-draft-btn--compact .jm-draft-arrow {
+                              display: none;
+                        } 
                     }
                 }
             }
@@ -38,8 +52,7 @@
             background: rgba(15, 23, 42, 0.92);
             backdrop-filter: blur(12px);
         }
-      <script src="/4jmarte-draft-launcher.js" defer></script> 
-    </style>
+     </style>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans antialiased flex flex-col min-h-screen selection:bg-brand-500 selection:text-white">
 
@@ -148,14 +161,7 @@
                         </a>
                         <a href="#competencies" class="px-7 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-bold text-sm uppercase tracking-wider transition-all duration-200 text-center">
                             Core Competencies
-                        </a>
-                        <div
-                            data-jm-draft-launcher
-                            data-url="https://4jmarte.ie/4jMarT-ITOT-CAD/4jmarte-draft.html"
-                            data-label="4jMARTE CAD"
-                            data-variant="compact"
-                            style="display:inline-flex;align-items:center;"
-                      ></div>
+                        </a>                        
                     </div>
                 </div>
             </div>
@@ -399,7 +405,13 @@ We remain committed to delivering secure, reliable, and innovative engineering s
                     <div class="p-5 rounded-2xl bg-slate-800/80 border border-slate-700/80 text-center hover:border-cyan-400 transition-colors">
                         <i class="fa-solid fa-file-contract text-2xl text-cyan-400 mb-3"></i>
                         <h4 class="font-bold text-sm text-slate-100">CSV Lifecycle Management</h4>
-                    </div>
+                    </div>                   
+                            data-jm-draft-launcher
+                            data-url="https://4jmarte.ie/4jMarT-ITOT-CAD/4jmarte-draft.html"
+                            data-label="4jMARTE CAD"
+                            data-variant="compact"
+                            style="display:inline-flex;align-items:center;"
+                      </div>
                 </div>
             </div>
         </section>
@@ -1276,5 +1288,6 @@ We remain committed to delivering secure, reliable, and innovative engineering s
             }, 1000);
         }
     </script>
+     <script src="/4jmarte-draft-launcher.js" defer></script> 
 </body>
 </html>
